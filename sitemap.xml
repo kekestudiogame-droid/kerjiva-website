@@ -1,6 +1,42 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://kerjiva.com/</loc>
   </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-hak-pencari-kerja.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-cv.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-hindari-penipuan-lowongan.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-keunggulan-kerjiva.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-perusahaan.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-verifikasi-email.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/artikel-wawancara.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kerjiva.com/panduan-kerja-aman.html</loc>
+  </url>
+
 </urlset>
+
