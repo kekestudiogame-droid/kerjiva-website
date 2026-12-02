@@ -3774,6 +3774,7 @@ const infoArticle4 = document.querySelector("#infoArticle4");
 const infoArticle5 = document.querySelector("#infoArticle5");
 const infoArticle6 = document.querySelector("#infoArticle6");
 const infoArticle7 = document.querySelector("#infoArticle7");
+const infoArticle8 = document.querySelector("#infoArticle8");
 const menuLogout = document.querySelector("#menuLogout");
 const menuHome = document.querySelector("#menuHome");
 
