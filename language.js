@@ -1952,6 +1952,104 @@
 "Kerjiva — Platform Karier Indonesia.":
   "Kerjiva — Indonesian Career Platform.",
 
+     
+  /* =====================================================
+     ARTIKEL 8 — PENTINGNYA VERIFIKASI EMAIL
+     ===================================================== */
+
+  "8. Pentingnya Verifikasi Email untuk Akun Kerjiva":
+    "8. The Importance of Email Verification for Your Kerjiva Account",
+
+  "Pentingnya Verifikasi Email untuk Akun Kerjiva":
+    "The Importance of Email Verification for Your Kerjiva Account",
+
+  "Pelajari pentingnya verifikasi email untuk menjaga keamanan akun dan menggunakan layanan Kerjiva Indonesia.":
+    "Learn why email verification is important for keeping your account secure and accessing Kerjiva services.",
+
+  "PANDUAN AKUN":
+    "ACCOUNT GUIDE",
+
+  "Kenali pentingnya verifikasi email untuk menjaga keamanan akun dan mendapatkan pengalaman menggunakan layanan Kerjiva dengan lebih baik.":
+    "Learn why email verification matters for account security and a better experience using Kerjiva services.",
+
+  "Saat mendaftar di Kerjiva, verifikasi email merupakan salah satu langkah penting yang perlu diselesaikan oleh setiap pengguna, baik pencari kerja maupun perusahaan.":
+    "When registering on Kerjiva, email verification is an important step that every user, including job seekers and companies, needs to complete.",
+
+  "Proses ini membantu memastikan bahwa alamat email yang digunakan dapat diakses oleh pemilik akun. Selain itu, verifikasi email juga menjadi bagian dari upaya Kerjiva dalam menjaga keamanan akun pengguna.":
+    "This process helps confirm that the registered email address can be accessed by the account owner. Email verification is also part of Kerjiva's efforts to help protect user accounts.",
+
+  "Panduan pentingnya verifikasi email untuk akun Kerjiva":
+    "A guide to the importance of email verification for Kerjiva accounts",
+
+  "Mengapa Verifikasi Email Penting?":
+    "Why Is Email Verification Important?",
+
+  "Dengan menyelesaikan verifikasi email, pengguna dapat memperoleh beberapa manfaat berikut:":
+    "By completing email verification, users can benefit in several ways:",
+
+  "Keamanan Akun:":
+    "Account Security:",
+
+  "Membantu memastikan bahwa alamat email yang didaftarkan dapat diakses oleh pemilik akun.":
+    "Helps confirm that the registered email address can be accessed by the account owner.",
+
+  "Informasi Penting:":
+    "Important Updates:",
+
+  "Membantu pengguna menerima pemberitahuan dan informasi terkait akun dari Kerjiva.":
+    "Helps users receive account-related notifications and updates from Kerjiva.",
+
+  "Akses Layanan:":
+    "Service Access:",
+
+  "Memenuhi persyaratan verifikasi untuk menggunakan fitur-fitur Kerjiva yang memerlukan akun terverifikasi.":
+    "Fulfils the verification requirement for using Kerjiva features that require a verified account.",
+
+  "Kepercayaan:":
+    "Trust:",
+
+  "Membantu membangun kepercayaan dalam penggunaan platform Kerjiva.":
+    "Helps build trust when using the Kerjiva platform.",
+
+  "Bagaimana Cara Melakukan Verifikasi Email?":
+    "How Do You Verify Your Email?",
+
+  "Proses verifikasi email cukup mudah. Setelah menyelesaikan pendaftaran akun, ikuti langkah-langkah berikut:":
+    "The email verification process is simple. After completing your account registration, follow these steps:",
+
+  "Buka kotak masuk email yang digunakan saat mendaftar.":
+    "Open the inbox of the email address you used to register.",
+
+  "Cari email verifikasi yang dikirimkan oleh Kerjiva.":
+    "Look for the verification email sent by Kerjiva.",
+
+  "Buka email tersebut dan klik tautan verifikasi.":
+    "Open the email and click the verification link.",
+
+  "Setelah berhasil, email Anda telah terverifikasi.":
+    "Once completed, your email address will be verified.",
+
+  "Bagaimana Jika Email Verifikasi Tidak Ditemukan?":
+    "What If You Cannot Find the Verification Email?",
+
+  "Jika email verifikasi belum masuk, periksa kembali folder Spam atau Junk. Pastikan juga alamat email yang digunakan saat pendaftaran sudah benar.":
+    "If you have not received the verification email, check your Spam or Junk folder. Also make sure that the email address used during registration is correct.",
+
+  "Jika masih belum menerima email verifikasi, gunakan fasilitas pengiriman ulang verifikasi apabila tersedia pada halaman akun Kerjiva.":
+    "If you still have not received the verification email, use the resend verification option if it is available on your Kerjiva account page.",
+
+  "Jadikan Keamanan Akun sebagai Prioritas":
+    "Make Account Security a Priority",
+
+  "Verifikasi email merupakan langkah sederhana yang memiliki peran penting dalam menjaga keamanan dan kelancaran penggunaan akun Kerjiva.":
+    "Email verification is a simple step that plays an important role in keeping your Kerjiva account secure and ensuring a smooth user experience.",
+
+  "Kami mengimbau seluruh pencari kerja dan perusahaan untuk menyelesaikan verifikasi email setelah melakukan pendaftaran agar dapat menggunakan layanan Kerjiva sesuai dengan ketentuan yang berlaku.":
+    "We encourage all job seekers and companies to complete email verification after registering so they can use Kerjiva services in accordance with the applicable requirements.",
+
+ 
+
+
  /* =====================================================
    KOMUNITAS KERJIVA
    ===================================================== */
