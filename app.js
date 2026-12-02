@@ -3876,6 +3876,11 @@ if (infoArticle7) {
     window.location.href = "artikel-keunggulan-kerjiva.html";
   };
 }
+if (infoArticle8) {
+  infoArticle8.onclick = function () {
+    window.location.href = "artikel-verifikasi-email.html";
+  };
+}
 
 if (menuHome) {
   menuHome.onclick = function () {
