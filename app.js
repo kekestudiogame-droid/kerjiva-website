@@ -13416,71 +13416,88 @@ function setupAuthButtons() {
 
 
 
-/* VERIFIKASI EMAIL BERHASIL */
+
+/* VERIFIKASI EMAIL */
+
 const verificationParams = new URLSearchParams(
   window.location.search
 );
 
 if (verificationParams.get("verified") === "email") {
 
-  const isEnglish =
-    localStorage.getItem("siteLanguage") === "en";
-
-  alert(
-    isEnglish
-      ? "Email Verification Successful!\n\nYour email has been successfully verified. You can now log in to your Kerjiva account."
-      : "Verifikasi Email Berhasil!\n\nEmail kamu berhasil diverifikasi. Sekarang, silakan masuk ke akun Kerjiva kamu."
-  );
-
-  // CLEAN UP SESSION AFTER USER CLICKS OK
   (async function () {
+
+    const isEnglish =
+      localStorage.getItem("siteLanguage") === "en";
 
     try {
 
-      if (
-        typeof supabaseAuth !== "undefined" &&
-        supabaseAuth.auth
-      ) {
-        await supabaseAuth.auth.signOut({
-          scope: "local"
-        });
+      const hashParams = new URLSearchParams(
+        window.location.hash.substring(1)
+      );
+
+      const verificationError =
+        verificationParams.get("error") ||
+        verificationParams.get("error_description") ||
+        hashParams.get("error") ||
+        hashParams.get("error_description");
+
+      if (verificationError) {
+        throw new Error(verificationError);
       }
+
+      const { data, error } =
+        await supabaseAuth.auth.getUser();
+
+      if (error) {
+        throw error;
+      }
+
+      const user = data?.user;
+
+      if (
+        !user ||
+        !(user.email_confirmed_at || user.confirmed_at)
+      ) {
+        throw new Error("Email belum dikonfirmasi oleh Supabase.");
+      }
+
+      alert(
+        isEnglish
+          ? "Email Verification Successful!\n\nYour email has been successfully verified. You can now log in to your Kerjiva account."
+          : "Verifikasi Email Berhasil!\n\nEmail kamu berhasil diverifikasi. Sekarang, silakan masuk ke akun Kerjiva kamu."
+      );
+
+      await supabaseAuth.auth.signOut({
+        scope: "local"
+      });
+
+      localStorage.removeItem("kerjivaUser");
+      localStorage.removeItem("kerjivaAccessToken");
+      localStorage.removeItem("kerjivaActiveRole");
+
+      window.close();
+      window.history.back();
 
     } catch (error) {
 
       console.error(
-        "Verifikasi email - pembersihan sesi:",
+        "Verifikasi email gagal:",
         error
       );
 
+      alert(
+        isEnglish
+          ? "Email Verification Could Not Be Confirmed.\n\nPlease make sure your verification link is valid and has not expired. You may need to request a new verification email."
+          : "Verifikasi Email Belum Berhasil.\n\nTautan verifikasi mungkin tidak valid atau sudah kedaluwarsa. Silakan minta email verifikasi baru."
+      );
+
     }
-
-    localStorage.removeItem("kerjivaUser");
-    localStorage.removeItem("kerjivaAccessToken");
-    localStorage.removeItem("kerjivaActiveRole");
-
-    // CLOSE VERIFICATION TAB
-    window.close();
-
-    // FALLBACK FOR MOBILE BROWSERS
-    window.history.back();
 
   })();
 
 }
 
-if (document.readyState === "loading") {
-
-  document.addEventListener(
-    "DOMContentLoaded",
-    setupAuthButtons
-  );
-
-} else {
-
-  setupAuthButtons();
-
-}
   // =====================================================
 // HANDOFF DARI LOGIN.HTML
 // LENGKAPI PROFIL PERUSAHAAN
