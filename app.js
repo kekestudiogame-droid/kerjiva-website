@@ -6180,20 +6180,41 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
           </div>
         </div>
 
-        <button
-          onclick="location.reload()"
-          style="
-            background:white;
-            color:#123b6d;
-            border:none;
-            padding:10px 18px;
-            border-radius:8px;
-            cursor:pointer;
-            font-weight:bold;
-          "
-        >
-          🔎 Cari Lowongan
-        </button>
+              <div style="
+          display:flex;
+          gap:10px;
+          align-items:center;
+        ">
+          <button
+            onclick="location.reload()"
+            style="
+              background:white;
+              color:#123b6d;
+              border:none;
+              padding:10px 18px;
+              border-radius:8px;
+              cursor:pointer;
+              font-weight:bold;
+            "
+          >
+            🔎 Cari Lowongan
+          </button>
+
+          <button
+            onclick="document.getElementById('menuLogout')?.click()"
+            style="
+              background:#dc2626;
+              color:white;
+              border:none;
+              padding:10px 18px;
+              border-radius:8px;
+              cursor:pointer;
+              font-weight:bold;
+            "
+          >
+            ↪ Logout
+          </button>
+        </div>
       </div>
 
       <!-- CONTENT --> 
