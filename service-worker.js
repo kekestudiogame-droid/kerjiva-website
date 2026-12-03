@@ -3,7 +3,7 @@
  // KERJIVA SERVICE WORKER
  // =====================================================
 
-const CACHE_NAME = "kerjiva-v2";
+const CACHE_NAME = "kerjiva-v3";
 
 const FILES_TO_CACHE = [
   "./",
