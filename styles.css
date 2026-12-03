@@ -123,92 +123,128 @@
   width: 100%;
 }
 
+
 /* =========================
    HERO HOMEPAGE KERJIVA
    ========================= */
 
 .hero {
-  background: linear-gradient(180deg, #f3f7fc 0%, #ffffff 100%);
-  padding: 70px 0 76px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(22, 100, 255, 0.08), transparent 28%),
+    linear-gradient(135deg, #f2f7ff 0%, #ffffff 72%);
+  padding: 76px 0 84px;
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
-  gap: 50px;
+  gap: 52px;
   align-items: center;
 }
 
 .eyebrow {
+  display: inline-flex;
+  align-items: center;
   font-size: 11px;
-  font-weight: 850;
-  letter-spacing: 1.6px;
-  color: #123b6d;
-  margin: 0 0 14px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: #1664ff;
+  background: #eaf1ff;
+  padding: 8px 13px;
+  border-radius: 999px;
+  margin: 0 0 20px;
 }
 
 .hero h1 {
-  font-size: clamp(42px, 5.5vw, 64px);
-  line-height: 1.08;
+  font-size: clamp(42px, 5.2vw, 62px);
+  line-height: 1.1;
   letter-spacing: -2.8px;
+  font-weight: 850;
+  color: #14213d;
   margin: 0 0 22px;
   max-width: 700px;
 }
 
 .hero h1 span {
-  color: #123b6d;
+  color: #1664ff;
 }
 
 .hero-copy {
-  font-size: 17px;
+  font-size: 16px;
   color: #657189;
-  max-width: 580px;
-  line-height: 1.75;
+  max-width: 570px;
+  line-height: 1.8;
   margin: 0;
 }
 
 .search-box {
-  margin-top: 28px;
+  margin-top: 30px;
   background: #ffffff;
   padding: 10px;
-  border: 1px solid #e1e8f0;
-  box-shadow: 0 12px 35px rgba(18, 59, 109, 0.09);
-  border-radius: 16px;
+  border: 1px solid #e3eaf4;
+  box-shadow: 0 14px 38px rgba(20, 50, 90, 0.10);
+  border-radius: 17px;
   display: grid;
   grid-template-columns: 1.2fr 1fr auto;
   gap: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: #a9c5ff;
+  box-shadow: 0 14px 38px rgba(22, 100, 255, 0.13);
 }
 
 .search-box input {
+  width: 100%;
   border: 0;
   outline: 0;
+  background: transparent;
   padding: 14px;
   font-size: 14px;
+  color: #14213d;
   min-width: 0;
+}
+
+.search-box input::placeholder {
+  color: #98a3b5;
 }
 
 .quick-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 17px;
+  gap: 9px;
+  margin-top: 19px;
 }
 
 .quick-tags button {
-  border: 1px solid #e1e8f0;
-  background: #ffffff;
+  border: 1px solid #e2e9f3;
+  background: rgba(255, 255, 255, 0.85);
   color: #657189;
-  padding: 9px 13px;
+  padding: 9px 14px;
   border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
   cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quick-tags button:hover {
+  background: #eaf1ff;
+  border-color: #c7d9ff;
+  color: #1664ff;
+  transform: translateY(-1px);
 }
 
 .hero-card {
-  background: #123b6d;
-  border-radius: 24px;
-  padding: 20px;
+  background: linear-gradient(145deg, #123b6d, #18549a);
+  border-radius: 25px;
+  padding: 22px;
   color: #ffffff;
-  box-shadow: 0 18px 45px rgba(18, 59, 109, 0.16);
+  box-shadow: 0 22px 50px rgba(18, 59, 109, 0.18);
 }
 
 .stat-card {
@@ -222,26 +258,34 @@
 }
 
 .stat-card span {
-  color: #c9d3e8;
+  color: #d2def0;
 }
 
 .mini-job {
   background: #ffffff;
-  color: var(--ink);
-  border-radius: 20px;
-  padding: 24px;
-  box-shadow: 0 18px 45px rgba(18, 59, 109, 0.10);
-  border: 1px solid #e8edf4;
+  color: #14213d;
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 20px 48px rgba(18, 59, 109, 0.11);
+  border: 1px solid #e8edf5;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mini-job:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 55px rgba(18, 59, 109, 0.15);
 }
 
 .mini-job h3 {
-  margin: 12px 0 5px;
+  margin: 12px 0 7px;
+  color: #14213d;
 }
 
 .mini-job p {
-  color: var(--muted);
+  color: #657189;
   margin: 0 0 12px;
   font-size: 13px;
+  line-height: 1.6;
 }
 
 .mini-job strong {
@@ -251,9 +295,9 @@
 .pill {
   display: inline-block;
   background: #eaf1ff;
-  color: #123b6d;
+  color: #1664ff;
   border-radius: 999px;
-  padding: 6px 9px;
+  padding: 7px 11px;
   font-size: 11px;
   font-weight: 800;
 }
