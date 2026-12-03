@@ -13412,6 +13412,7 @@ function setupAuthButtons() {
   }
 
 }
+  setupAuthButtons();
   
 
 
