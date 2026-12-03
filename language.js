@@ -2014,8 +2014,8 @@
   "Bagaimana Cara Melakukan Verifikasi Email?":
     "How Do You Verify Your Email?",
 
-  "Proses verifikasi email cukup mudah. Setelah menyelesaikan pendaftaran akun, ikuti langkah-langkah berikut:":
-    "The email verification process is simple. After completing your account registration, follow these steps:",
+ "Verifikasi email merupakan langkah penting untuk memastikan bahwa alamat email yang Anda gunakan saat mendaftar akun Kerjiva benar-benar aktif dan dapat diakses. Apabila pendaftaran akun sudah selesai, ikuti langkah-langkah berikut:":
+  "Email verification is an important step to ensure that the email address you used to register your Kerjiva account is active and accessible. If you have completed your account registration, follow these steps:",
 
   "Buka kotak masuk email yang digunakan saat mendaftar.":
     "Open the inbox of the email address you used to register.",
