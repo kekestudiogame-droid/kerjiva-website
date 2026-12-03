@@ -130,7 +130,6 @@
 
 .hero {
   position: relative;
-  overflow: hidden;
   background:
     radial-gradient(circle at 88% 18%, rgba(22, 100, 255, 0.08), transparent 28%),
     linear-gradient(135deg, #f2f7ff 0%, #ffffff 72%);
