@@ -4298,53 +4298,37 @@ function showLogoutEffect() {
   return overlay;
 }
 
-if (menuLogout) {
-  menuLogout.addEventListener("click", async () => {
-    const logoutEffect = showLogoutEffect();
-    try {
+async function performKerjivaLogout() {
+  showLogoutEffect();
 
-      // ==================================================
-      // LOGOUT MENU UTAMA
-      // BENAR-BENAR AKHIRI SESSION SUPABASE
-      // ==================================================
-      if (
-        typeof supabaseAuth !== "undefined" &&
-        supabaseAuth.auth
-      ) {
-        const { error } =
-          await supabaseAuth.auth.signOut();
+  try {
+    if (
+      typeof supabaseAuth !== "undefined" &&
+      supabaseAuth.auth
+    ) {
+      const { error } =
+        await supabaseAuth.auth.signOut();
 
-        if (error) {
-          console.error(
-            "Logout Supabase error:",
-            error
-          );
-        }
+      if (error) {
+        console.error("Logout Supabase error:", error);
       }
-
-    } catch (error) {
-      console.error(
-        "Logout error:",
-        error
-      );
     }
+  } catch (error) {
+    console.error("Logout error:", error);
+  }
 
-    // ==================================================
-    // HAPUS SESSION KERJIVA
-    // ==================================================
-    localStorage.removeItem("kerjivaUser");
-    localStorage.removeItem("kerjivaAccessToken");
-    localStorage.removeItem("kerjivaActiveRole");
+  localStorage.removeItem("kerjivaUser");
+  localStorage.removeItem("kerjivaAccessToken");
+  localStorage.removeItem("kerjivaActiveRole");
 
-    // ==================================================
-    // KEMBALI KE HALAMAN UTAMA
-    // ==================================================
-    setTimeout(() => {
-      window.location.reload();
-    }, 1000);
-  });
+  setTimeout(() => {
+    window.location.reload();
+  }, 1000);
 }
 
+if (menuLogout) {
+  menuLogout.addEventListener("click", performKerjivaLogout);
+}
 if (loginBtn) {
   loginBtn.addEventListener("click", () => {
 
