@@ -12,7 +12,7 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background: #ff0000 !important;
+ background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid #e8edf4;
