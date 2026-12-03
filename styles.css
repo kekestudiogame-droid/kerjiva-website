@@ -507,6 +507,32 @@ footer {
   .search-box{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
 }
+/* FIX TOMBOL X LOGIN DAN DAFTAR */
+#authModal .modal-card {
+  position: relative;
+}
+
+#authModal #closeModal {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: #eef3ff;
+  color: #123b6d;
+  border: none;
+  border-radius: 50%;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
 
 @media(max-width:560px){
 
