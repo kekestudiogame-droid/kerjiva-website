@@ -6185,7 +6185,7 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
           </button>
 
           <button
-            onclick="document.getElementById('menuLogout')?.click()"
+           onclick="performKerjivaLogout()"
             style="
               background:#dc2626;
               color:white;
