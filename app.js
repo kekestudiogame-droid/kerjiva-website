@@ -3777,6 +3777,7 @@ const infoArticle5 = document.querySelector("#infoArticle5");
 const infoArticle6 = document.querySelector("#infoArticle6");
 const infoArticle7 = document.querySelector("#infoArticle7");
 const infoArticle8 = document.querySelector("#infoArticle8");
+const infoArticle9 = document.querySelector("#infoArticle9");
 const menuLogout = document.querySelector("#menuLogout");
 const menuHome = document.querySelector("#menuHome");
 
@@ -3881,6 +3882,11 @@ if (infoArticle7) {
 if (infoArticle8) {
   infoArticle8.onclick = function () {
     window.location.href = "artikel-verifikasi-email.html";
+  };
+}
+if (infoArticle9) {
+  infoArticle9.onclick = function () {
+    window.location.href = "artikel-perjalanan-kerjiva.html";
   };
 }
 
