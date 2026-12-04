@@ -1130,4 +1130,102 @@ footer{border-top:1px solid var(--line)}
     font-size: 21px !important;
   }
 }
+/* =========================================
+   KERJIVA INDONESIA - JOB CARD REDESIGN
+   ========================================= */
+
+#jobsGrid {
+  gap: 22px;
+}
+
+#jobsGrid .job-card {
+  position: relative;
+  padding: 23px;
+  border: 1px solid #e5ebf3;
+  border-radius: 19px;
+  background: linear-gradient(160deg, #ffffff 0%, #fbfdff 100%);
+  box-shadow: 0 5px 18px rgba(18, 59, 109, .045);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+#jobsGrid .job-card:hover {
+  transform: translateY(-5px);
+  border-color: #c9dbee;
+  box-shadow: 0 16px 35px rgba(18, 59, 109, .11);
+}
+
+#jobsGrid .job-top {
+  align-items: center;
+  min-height: 44px;
+}
+
+#jobsGrid .company-logo {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 13px;
+  background: #f0f5fc;
+  color: #123b6d;
+}
+
+#jobsGrid .job-card h3 {
+  margin: 19px 0 7px;
+  color: #14213d;
+  font-size: 19px;
+  line-height: 1.4;
+  letter-spacing: -.35px;
+}
+
+#jobsGrid .job-card .company {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#jobsGrid .job-meta {
+  gap: 9px;
+  margin: 17px 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+#jobsGrid .job-card .salary {
+  display: inline-block;
+  color: #123b6d;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#jobsGrid .job-actions {
+  margin-top: 19px;
+  padding-top: 15px;
+  border-top: 1px solid #edf1f6;
+}
+
+#jobsGrid .job-actions button {
+  padding: 8px 11px;
+  border-radius: 9px;
+  font-size: 13px;
+  transition: background .2s ease, color .2s ease;
+}
+
+#jobsGrid .job-actions button:hover {
+  background: #edf4ff;
+  color: #123b6d;
+}
+
+@media (max-width: 560px) {
+  #jobsGrid {
+    gap: 15px;
+  }
+
+  #jobsGrid .job-card {
+    padding: 20px;
+    border-radius: 17px;
+  }
+
+  #jobsGrid .job-card h3 {
+    font-size: 18px;
+  }
+}
 
