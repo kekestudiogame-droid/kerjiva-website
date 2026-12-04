@@ -72,12 +72,34 @@ footer{border-top:1px solid var(--line)}
     gap:4px;
   }
 
- .language-switcher{
+.language-switcher{
   display:flex;
   flex-direction:column;
-  align-items:stretch;
-  gap:4px;
+  align-items:flex-start;
+  position:relative;
   white-space:nowrap;
+}
+
+#languageDropdown{
+  position:absolute;
+  top:100%;
+  right:0;
+  min-width:145px;
+  padding:6px !important;
+  background:#fff;
+  border:1px solid #e2e8f0;
+  border-radius:10px;
+  box-shadow:0 8px 25px rgba(20,33,61,.15);
+  z-index:99999;
+}
+
+#languageDropdown button{
+  display:block;
+  width:100%;
+  text-align:left;
+  padding:10px 12px;
+  font-size:12px;
+  border-radius:7px;
 }
 
   .language-switcher button{
