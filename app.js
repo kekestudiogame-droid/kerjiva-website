@@ -3673,7 +3673,7 @@ function openJobDetails(idx) {
 // =====================================================
 
 jobsGrid.addEventListener("click", e => {
-
+alert("TES: KLIK JOBSGRID TERDETEKSI");
   const details =
     e.target.closest("[data-details]");
 
