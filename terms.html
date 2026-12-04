@@ -119,15 +119,17 @@
     <h2 id="terms5Title">5. Pembayaran dan Pemasangan Lowongan</h2>
 
     <p id="terms5Text1">
-      Perusahaan dapat dikenakan biaya untuk layanan pemasangan lowongan
-      sesuai dengan harga dan ketentuan pembayaran yang berlaku pada
-       Kerjiva
-    </p>
+     Saat ini, Kerjiva menyediakan layanan pemasangan lowongan kerja
+     secara gratis bagi perusahaan. Perusahaan dapat memasang lowongan
+     tanpa dikenakan biaya selama program gratis ini masih berlaku.
+   </p>
 
-    <p id="terms5Text2">
-      Pembayaran yang telah dilakukan mengikuti ketentuan layanan dan
-      kebijakan pembayaran yang berlaku.
-    </p>
+   <p id="terms5Text2">
+    Apabila di kemudian hari terdapat perubahan kebijakan atau
+    penerapan biaya untuk layanan tertentu, Kerjiva akan menyampaikan
+    informasi mengenai harga, ketentuan, dan metode pembayaran yang
+    berlaku melalui platform atau saluran komunikasi resmi Kerjiva.
+  </p>
 
     <h2 id="terms6Title">6. Larangan Penggunaan</h2>
 
@@ -189,7 +191,25 @@
       memahami, dan menyetujui Syarat & Ketentuan ini.
     </p>
 
- <p style="margin-top:40px; text-align:center;" id="termsCopyright">
+<div style="text-align:center; margin:32px 0 10px;">
+  <a
+    id="termsBackButton"
+    href="index.html"
+    style="
+      display:inline-block;
+      padding:12px 24px;
+      background:#123b6d;
+      color:#ffffff;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:600;
+    "
+  >
+    Kembali ke Kerjiva
+  </a>
+</div>
+
+<p style="margin-top:40px; text-align:center;" id="termsCopyright">
   © Kerjiva
 </p>
 
@@ -237,10 +257,9 @@
 
           terms5Title: "5. Pembayaran dan Pemasangan Lowongan",
           terms5Text1:
-          "Perusahaan dapat dikenakan biaya untuk layanan pemasangan lowongan sesuai dengan harga dan ketentuan pembayaran yang berlaku pada Kerjiva.",
-          terms5Text2:
-            "Pembayaran yang telah dilakukan mengikuti ketentuan layanan dan kebijakan pembayaran yang berlaku.",
-
+             "Saat ini, Kerjiva menyediakan layanan pemasangan lowongan kerja secara gratis bagi perusahaan. Perusahaan dapat memasang lowongan tanpa dikenakan biaya selama program gratis ini masih berlaku.",
+         terms5Text2:
+             "Apabila di kemudian hari terdapat perubahan kebijakan atau penerapan biaya untuk layanan tertentu, Kerjiva akan menyampaikan informasi mengenai harga, ketentuan, dan metode pembayaran yang berlaku melalui platform atau saluran komunikasi resmi Kerjiva.",
           terms6Title: "6. Larangan Penggunaan",
           terms6Text: "Pengguna dilarang:",
           terms6Item1: "Memasang lowongan pekerjaan palsu atau menyesatkan.",
@@ -270,6 +289,7 @@
             "Dengan menggunakan Kerjiva, Anda menyatakan telah membaca, memahami, dan menyetujui Syarat & Ketentuan ini.",
 
             copyright: "© Kerjiva"
+          backButton: "Kembali ke Kerjiva"
         },
 
         en: {
@@ -306,10 +326,9 @@
 
           terms5Title: "5. Payments and Job Posting",
           terms5Text1:
-            "Companies may be charged a fee for job posting services according to the prices and payment terms applicable on Kerjiva.",
+           "Currently, Kerjiva provides free job posting services for companies. Companies can publish job vacancies without being charged while this free program remains in effect.",
           terms5Text2:
-            "Payments that have been made are subject to the applicable service terms and payment policies.",
-
+            "If there are any policy changes or fees introduced for certain services in the future, Kerjiva will provide information about the applicable prices, terms, and payment methods through the platform or Kerjiva's official communication channels.",
           terms6Title: "6. Prohibited Use",
           terms6Text: "Users are prohibited from:",
           terms6Item1: "Posting false or misleading job vacancies.",
@@ -341,6 +360,7 @@
             "By using Kerjiva, you acknowledge that you have read, understood, and agreed to these Terms & Conditions.",
 
           copyright: "© Kerjiva"
+          backButton: "Back to Kerjiva"
         }
       };
 
@@ -397,6 +417,7 @@
       document.getElementById("terms11Text").textContent = t.terms11Text;
 
       document.getElementById("termsCopyright").textContent = t.copyright;
+      document.getElementById("termsBackButton").textContent = t.backButton;
     }
 
     document.addEventListener("DOMContentLoaded", translateTermsPage);
