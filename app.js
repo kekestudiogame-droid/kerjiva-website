@@ -3141,7 +3141,7 @@ function showJobseekerRegistrationAfterLogin() {
 
 
 async function submitApplication(job){
-  alert("TES: submitApplication TERPANGGIL");
+ 
 const accessToken = localStorage.getItem("kerjivaAccessToken");
 
 const userData = localStorage.getItem("kerjivaUser");
