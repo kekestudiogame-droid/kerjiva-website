@@ -2067,10 +2067,10 @@
 "Dari sebuah langkah awal hingga berkembang di Indonesia dan Malaysia, Kerjiva terus membangun platform yang mempertemukan pencari kerja dengan perusahaan melalui teknologi.":
   "From its early beginnings to its growth in Indonesia and Malaysia, Kerjiva continues to build a platform that connects job seekers with companies through technology.",
 
-"Setiap perjalanan besar selalu dimulai dari sebuah gagasan. Kerjiva hadir dengan tujuan untuk membantu mempertemukan pencari kerja dengan perusahaan melalui sebuah platform karier yang mudah diakses dan digunakan.":
+"Perjalanan besar selalu dimulai dari sebuah gagasan. Kerjiva hadir dengan tujuan untuk membantu mempertemukan pencari kerja dengan perusahaan melalui sebuah platform karier yang mudah diakses dan digunakan.":
   "Every great journey begins with an idea. Kerjiva was established with the goal of connecting job seekers with companies through an accessible and easy-to-use career platform.",
 
-"Kami percaya bahwa kesempatan kerja yang baik seharusnya dapat ditemukan dengan lebih mudah. Di sisi lain, perusahaan juga membutuhkan sarana yang membantu mereka menjangkau kandidat yang sesuai dengan kebutuhan.":
+     "Kami percaya bahwa kesempatan kerja yang baik seharusnya dapat ditemukan dengan lebih mudah. Di sisi lain, perusahaan juga membutuhkan sarana yang membantu mereka menjangkau kandidat yang sesuai dengan kebutuhan.":
   "We believe that good job opportunities should be easier to find. At the same time, companies need a platform that helps them reach candidates who match their requirements.",
 
 "Dari tujuan tersebut, Kerjiva terus dikembangkan sebagai platform digital yang berfokus pada kebutuhan pencari kerja dan perusahaan.":
