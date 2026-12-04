@@ -1229,3 +1229,96 @@ footer{border-top:1px solid var(--line)}
   }
 }
 
+/* =========================================
+   KERJIVA INDONESIA - HOW IT WORKS REDESIGN
+   ========================================= */
+
+#how {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff8ef 0%, #fff2df 100%);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+#how .section-heading {
+  margin-bottom: 42px;
+}
+
+#how .section-heading .eyebrow {
+  color: #e87918;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+#how .section-heading h2 {
+  color: #14213d;
+  font-size: clamp(27px, 3vw, 36px);
+  letter-spacing: -1px;
+}
+
+#how .steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+#how .steps article {
+  position: relative;
+  padding: 32px 27px;
+  background: #ffffff;
+  border: 1px solid #f6dfc5;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(190, 105, 25, .07);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+#how .steps article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px rgba(190, 105, 25, .13);
+}
+
+#how .steps article span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: #fff0dc;
+  color: #e87918;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+#how .steps article h3 {
+  margin: 0 0 10px;
+  color: #14213d;
+  font-size: 20px;
+}
+
+#how .steps article p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+@media (max-width: 700px) {
+  #how {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  #how .steps {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  #how .steps article {
+    padding: 25px;
+  }
+}
+
+
