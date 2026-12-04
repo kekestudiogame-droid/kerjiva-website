@@ -1229,14 +1229,14 @@ footer{border-top:1px solid var(--line)}
   }
 }
 
+
 /* =========================================
    KERJIVA INDONESIA - HOW IT WORKS REDESIGN
    ========================================= */
 
 #how {
   position: relative;
-  overflow: hidden;
-  background: linear-gradient(180deg, #fff8ef 0%, #fff2df 100%);
+  background: #ffffff;
   padding-top: 80px;
   padding-bottom: 80px;
 }
@@ -1267,15 +1267,15 @@ footer{border-top:1px solid var(--line)}
   position: relative;
   padding: 32px 27px;
   background: #ffffff;
-  border: 1px solid #f6dfc5;
+  border: 1px solid #e8edf4;
   border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(190, 105, 25, .07);
+  box-shadow: 0 8px 25px rgba(20, 33, 61, .055);
   transition: transform .25s ease, box-shadow .25s ease;
 }
 
 #how .steps article:hover {
   transform: translateY(-5px);
-  box-shadow: 0 16px 32px rgba(190, 105, 25, .13);
+  box-shadow: 0 16px 32px rgba(20, 33, 61, .10);
 }
 
 #how .steps article span {
@@ -1320,5 +1320,3 @@ footer{border-top:1px solid var(--line)}
     padding: 25px;
   }
 }
-
-
