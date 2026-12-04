@@ -81,32 +81,29 @@ footer{border-top:1px solid var(--line)}
 }
 
 #languageDropdown{
-  position:absolute;
-  top:calc(100% + 6px);
-  left:0;
-  right:auto;
-  width:145px;
-  min-width:145px;
-  padding:5px !important;
-  background:#fff;
-  border:1px solid #e2e8f0;
-  border-radius:10px;
-  box-shadow:0 8px 25px rgba(20,33,61,.15);
-  z-index:99999;
+  position:static;
+  width:100%;
+  min-width:0;
+  padding:4px 0 4px 12px !important;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
 }
 
 #languageDropdown button{
   display:flex;
   align-items:center;
   width:100%;
-  min-height:40px;
-  padding:9px 12px;
+  min-height:42px;
+  padding:10px 12px;
+  margin:2px 0;
   border:0;
-  border-radius:7px;
-  background:#fff;
+  border-radius:10px;
+  background:transparent;
   color:#14213d;
   text-align:left;
-  font-size:12px;
+  font-size:13px;
   cursor:pointer;
 }
 
