@@ -731,3 +731,16 @@ footer{border-top:1px solid var(--line)}
   color: #fff;
   box-shadow: 0 3px 8px rgba(22, 100, 255, .20);
 }
+/* Dashboard Jobseeker - Mobile */
+@media (max-width: 560px) {
+  #jobseekerDashboard #jobseekerDashboardActions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  #jobseekerDashboard #jobseekerDashboardActions button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
