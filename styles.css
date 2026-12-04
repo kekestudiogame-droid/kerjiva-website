@@ -809,14 +809,18 @@ footer{border-top:1px solid var(--line)}
 }
 
 #home .kerjiva-promo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
   margin: 0 0 30px;
-  padding: 12px 16px;
-  border: 1px solid #dce8f6;
-  border-radius: 16px;
-  background: rgba(255,255,255,.88);
-  box-shadow: 0 8px 24px rgba(18,59,109,.07);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
-
 #home .kerjiva-promo-title {
   font-size: 23px;
   letter-spacing: .8px;
@@ -953,11 +957,11 @@ footer{border-top:1px solid var(--line)}
     padding: 35px 0 45px;
   }
 
-  #home .kerjiva-promo {
-    gap: 8px !important;
-    padding: 10px;
-    margin-bottom: 25px;
-  }
+#home .kerjiva-promo {
+  gap: 8px !important;
+  padding: 0;
+  margin-bottom: 25px;
+}
 
   #home .kerjiva-promo-title {
     font-size: 18px;
