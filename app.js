@@ -3679,12 +3679,7 @@ jobsGrid.addEventListener("click", e => {
 
   const apply =
     e.target.closest("[data-apply]");
-  alert(
-  "TES TARGET: " +
-  (apply
-    ? "TOMBOL LAMAR TERDETEKSI"
-    : "TOMBOL LAMAR TIDAK TERDETEKSI")
-);
+
 
   if (!details && !apply) return;
 
