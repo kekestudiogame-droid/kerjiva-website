@@ -1006,4 +1006,128 @@ footer{border-top:1px solid var(--line)}
     padding: 28px 20px !important;
   }
 }
+/* =========================================
+   KERJIVA INDONESIA - JOBS SECTION REDESIGN
+   ========================================= */
+
+#jobs {
+  background: #ffffff;
+}
+
+#jobs .section-heading {
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+#jobs .section-heading h2 {
+  color: #14213d;
+  font-size: clamp(27px, 3vw, 36px);
+  letter-spacing: -1px;
+}
+
+#jobs .section-heading .eyebrow {
+  color: #1d5fa7;
+  letter-spacing: 1.8px;
+}
+
+#jobs #categoryFilter {
+  min-height: 46px;
+  min-width: 175px;
+  padding: 0 38px 0 14px;
+  border: 1px solid #dce5f0;
+  border-radius: 12px;
+  background-color: #f8fafd;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+}
+
+#jobs #categoryFilter:focus {
+  border-color: #8db5e3;
+  box-shadow: 0 0 0 3px rgba(29,95,167,.09);
+}
+
+/* KARTU PROMOSI */
+
+#jobs .container > div[style*="display:grid"] {
+  gap: 22px !important;
+  margin-bottom: 36px !important;
+}
+
+#jobs .container > div[style*="display:grid"] > div {
+  min-width: 0;
+  padding: 32px !important;
+  border-radius: 22px !important;
+  box-shadow: 0 14px 32px rgba(18,59,109,.12) !important;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+#jobs .container > div[style*="display:grid"] > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 38px rgba(18,59,109,.17) !important;
+}
+
+#jobs .container > div[style*="display:grid"] h3 {
+  font-size: 23px !important;
+  letter-spacing: -.4px;
+}
+
+#jobs .container > div[style*="display:grid"] p {
+  font-size: 15px;
+  line-height: 1.75 !important;
+}
+
+#jobs .container > div[style*="display:grid"] button {
+  min-height: 44px;
+  padding: 12px 22px !important;
+  border-radius: 11px !important;
+  transition: transform .2s ease, background .2s ease;
+}
+
+#jobs .container > div[style*="display:grid"] button:hover {
+  transform: translateY(-2px);
+}
+
+/* AREA IKLAN */
+
+#jobs .container > div[style*="max-width:970px"] {
+  border: 1px solid #e8edf4 !important;
+  border-radius: 14px !important;
+  background: #f9fbfe !important;
+  box-shadow: none !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  #jobs .section-heading {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #jobs #categoryFilter {
+    width: 100%;
+  }
+
+  #jobs .container > div[style*="display:grid"] {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  #jobs .container > div[style*="display:grid"] > div {
+    padding: 25px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  #jobs .section-heading h2 {
+    font-size: 28px;
+  }
+
+  #jobs .container > div[style*="display:grid"] h3 {
+    font-size: 21px !important;
+  }
+}
 
