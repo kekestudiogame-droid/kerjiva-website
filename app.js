@@ -6172,11 +6172,11 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
           </div>
         </div>
 
-              <div style="
-          display:flex;
-          gap:10px;
-          align-items:center;
-        ">
+           <div id="jobseekerDashboardActions" style="
+            display:flex;
+            gap:10px;
+            align-items:center;
+            ">
           <button
             onclick="location.reload()"
             style="
