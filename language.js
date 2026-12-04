@@ -2048,6 +2048,145 @@
     "We encourage all job seekers and companies to complete email verification after registering so they can use Kerjiva services in accordance with the applicable requirements.",
 
  
+/* =====================================================
+   ARTIKEL 9 — PERJALANAN KERJIVA
+   ===================================================== */
+
+"9. Perjalanan Kerjiva: Menghubungkan Karier Melintasi Batas Negara":
+  "9. Kerjiva's Journey: Connecting Careers Across Borders",
+
+"Perjalanan Kerjiva: Menghubungkan Karier Melintasi Batas Negara":
+  "Kerjiva's Journey: Connecting Careers Across Borders",
+
+"Perjalanan Kerjiva: Menghubungkan Karier Indonesia dan Malaysia":
+  "Kerjiva's Journey: Connecting Careers in Indonesia and Malaysia",
+
+"TENTANG KERJIVA":
+  "ABOUT KERJIVA",
+
+"Dari sebuah langkah awal hingga berkembang di Indonesia dan Malaysia, Kerjiva terus membangun platform yang mempertemukan pencari kerja dengan perusahaan melalui teknologi.":
+  "From its early beginnings to its growth in Indonesia and Malaysia, Kerjiva continues to build a platform that connects job seekers with companies through technology.",
+
+"Setiap perjalanan besar selalu dimulai dari sebuah gagasan. Kerjiva hadir dengan tujuan untuk membantu mempertemukan pencari kerja dengan perusahaan melalui sebuah platform karier yang mudah diakses dan digunakan.":
+  "Every great journey begins with an idea. Kerjiva was established with the goal of connecting job seekers with companies through an accessible and easy-to-use career platform.",
+
+"Kami percaya bahwa kesempatan kerja yang baik seharusnya dapat ditemukan dengan lebih mudah. Di sisi lain, perusahaan juga membutuhkan sarana yang membantu mereka menjangkau kandidat yang sesuai dengan kebutuhan.":
+  "We believe that good job opportunities should be easier to find. At the same time, companies need a platform that helps them reach candidates who match their requirements.",
+
+"Dari tujuan tersebut, Kerjiva terus dikembangkan sebagai platform digital yang berfokus pada kebutuhan pencari kerja dan perusahaan.":
+  "With this goal in mind, Kerjiva continues to develop as a digital platform focused on the needs of job seekers and companies.",
+
+"Perjalanan Kerjiva dalam menghubungkan kesempatan karier di Indonesia dan Malaysia":
+  "Kerjiva's journey in connecting career opportunities in Indonesia and Malaysia",
+
+"Memulai Langkah di Indonesia":
+  "Starting the Journey in Indonesia",
+
+"Indonesia menjadi bagian awal dari perjalanan Kerjiva. Platform ini dikembangkan untuk membantu pencari kerja menemukan informasi lowongan dan memberikan ruang bagi perusahaan untuk memperkenalkan kesempatan kerja yang tersedia.":
+  "Indonesia was the starting point of Kerjiva's journey. The platform was developed to help job seekers find job listings and provide companies with a space to share available employment opportunities.",
+
+"Seiring waktu, Kerjiva terus melakukan pengembangan pada berbagai bagian platform. Mulai dari proses pendaftaran, pengelolaan profil pencari kerja, publikasi lowongan, hingga fitur untuk mendukung proses lamaran.":
+  "Over time, Kerjiva has continued to improve various parts of the platform, from registration and job seeker profile management to job publishing and features that support the application process.",
+
+"Setiap pengembangan dilakukan dengan memperhatikan kemudahan penggunaan, kejelasan informasi, dan pengalaman pengguna saat mengakses layanan.":
+  "Every improvement is made with a focus on ease of use, clear information, and the user experience when accessing the services.",
+
+"Berkembang ke Malaysia":
+  "Expanding into Malaysia",
+
+"Perjalanan Kerjiva kemudian melangkah lebih jauh dengan menghadirkan platform untuk pasar Malaysia melalui Kerjiva Malaysia.":
+  "Kerjiva then took another step forward by introducing a platform for the Malaysian market through Kerjiva Malaysia.",
+
+"Ekspansi ini menjadi langkah penting dalam perjalanan Kerjiva. Platform Malaysia dikembangkan dengan kebutuhan pengguna setempat sebagai perhatian utama, termasuk penggunaan bahasa dan penyesuaian layanan.":
+  "This expansion marked an important milestone in Kerjiva's journey. The Malaysian platform is developed with local user needs in mind, including language and service adjustments.",
+
+"Kehadiran di dua negara membuka kesempatan bagi Kerjiva untuk terus belajar, berkembang, dan memahami kebutuhan pasar tenaga kerja yang berbeda.":
+  "Operating in two countries gives Kerjiva the opportunity to keep learning, growing, and understanding the different needs of each job market.",
+
+"Perkembangan yang Terus Dibangun":
+  "Continuous Growth",
+
+"Dalam perjalanannya, Kerjiva terus mencatat perkembangan melalui perusahaan dan pencari kerja yang mendaftar di platform.":
+  "Throughout its journey, Kerjiva has continued to grow through companies and job seekers registering on the platform.",
+
+"Sekitar 50 perusahaan telah terdaftar di Kerjiva Indonesia.":
+  "Approximately 50 companies have registered on Kerjiva Indonesia.",
+
+"Sebanyak 9 perusahaan telah terdaftar di Kerjiva Malaysia.":
+  "A total of 9 companies have registered on Kerjiva Malaysia.",
+
+"Hampir 60 pencari kerja telah terdaftar secara keseluruhan di kedua platform.":
+  "Nearly 60 job seekers have registered across both platforms.",
+
+"Angka tersebut merupakan bagian dari perkembangan pendaftaran pengguna dan perusahaan. Bagi kami, setiap pendaftaran adalah kesempatan untuk terus meningkatkan kualitas layanan dan membangun kepercayaan terhadap platform.":
+  "These figures reflect the registration growth of users and companies. For us, every registration is an opportunity to improve our services and build trust in the platform.",
+
+"Membangun Platform yang Terus Berkembang":
+  "Building a Platform That Keeps Growing",
+
+"Kerjiva tidak hanya berfokus pada penyediaan informasi lowongan kerja. Kami juga terus mengembangkan fitur yang mendukung kebutuhan pengguna dalam proses mencari pekerjaan maupun mengelola rekrutmen.":
+  "Kerjiva is not only focused on providing job listings. We also continue to develop features that support users in finding jobs and managing recruitment processes.",
+
+"Beberapa bagian yang menjadi perhatian pengembangan Kerjiva antara lain:":
+  "Some of the key areas in Kerjiva's ongoing development include:",
+
+"Informasi Lowongan Kerja:":
+  "Job Listings:",
+
+"Membantu pencari kerja menemukan informasi kesempatan kerja yang dipublikasikan perusahaan.":
+  "Helping job seekers find employment opportunities published by companies.",
+
+"Profil Pencari Kerja:":
+  "Job Seeker Profiles:",
+
+"Memberikan ruang bagi pengguna untuk melengkapi informasi dan dokumen pendukung karier.":
+  "Providing users with a space to complete their information and career-related documents.",
+
+"Fasilitas Perusahaan:":
+  "Company Features:",
+
+"Membantu perusahaan mengelola informasi perusahaan dan mempublikasikan lowongan.":
+  "Helping companies manage their company information and publish job vacancies.",
+
+"Proses Lamaran:":
+  "Application Process:",
+
+"Mendukung proses pengiriman dan pengelolaan lamaran melalui platform.":
+  "Supporting the submission and management of job applications through the platform.",
+
+"Keamanan Akun:":
+  "Account Security:",
+
+"Menerapkan langkah-langkah seperti verifikasi email untuk membantu menjaga keamanan akun pengguna.":
+  "Implementing measures such as email verification to help protect user accounts.",
+
+"Kepercayaan dan Pengalaman Pengguna":
+  "Trust and User Experience",
+
+"Kami memahami bahwa informasi pekerjaan berkaitan dengan keputusan penting dalam kehidupan seseorang. Karena itu, kejelasan informasi, keamanan akun, dan kemudahan penggunaan menjadi hal yang terus diperhatikan dalam pengembangan Kerjiva.":
+  "We understand that job information is connected to important decisions in people's lives. That is why clear information, account security, and ease of use remain important priorities in Kerjiva's development.",
+
+"Kami juga menyadari bahwa membangun platform yang dapat dipercaya membutuhkan proses berkelanjutan. Kerjiva akan terus melakukan evaluasi dan perbaikan berdasarkan kebutuhan serta pengalaman pengguna.":
+  "We also recognize that building a trustworthy platform requires an ongoing effort. Kerjiva will continue to evaluate and improve its services based on user needs and experiences.",
+
+"Melangkah ke Masa Depan":
+  "Moving Forward",
+
+"Perjalanan Kerjiva masih terus berjalan. Kami memiliki banyak hal untuk dikembangkan, mulai dari peningkatan fitur, penyempurnaan pengalaman pengguna, hingga memperluas jangkauan layanan.":
+  "Kerjiva's journey is still ongoing. There is much more to develop, from improving features and enhancing the user experience to expanding the reach of our services.",
+
+"Kami berharap Kerjiva dapat terus menjadi platform yang bermanfaat bagi pencari kerja dan perusahaan, baik di Indonesia maupun Malaysia.":
+  "We hope Kerjiva will continue to be a useful platform for job seekers and companies in both Indonesia and Malaysia.",
+
+"Bagi kami, perkembangan bukan hanya tentang bertambahnya jumlah pengguna atau perusahaan yang bergabung. Perkembangan juga berarti terus belajar, memperbaiki layanan, dan menghadirkan pengalaman yang lebih baik dari waktu ke waktu.":
+  "For us, growth is not only about increasing the number of users or companies joining the platform. It also means continuously learning, improving our services, and delivering a better experience over time.",
+
+"Kerjiva — Your Career, Your Future.":
+  "Kerjiva — Your Career, Your Future.",
+
+"Menghubungkan kesempatan, membangun masa depan karier.":
+  "Connecting opportunities, building career futures.",
+
 
 
  /* =====================================================
