@@ -1312,7 +1312,7 @@ if (
 
       <div class="job-actions">
 
-      <button data-details="${originalIndex}">
+     <button type="button" data-details="${originalIndex}">
           ${
             language === "en"
               ? "View Details"
@@ -1320,7 +1320,7 @@ if (
           }
         </button>
 
-       <button data-apply="${originalIndex}">
+      <button type="button" data-apply="${originalIndex}">
           ${
             language === "en"
               ? "Apply →"
