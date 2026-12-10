@@ -6236,7 +6236,18 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
             Kelola CV dan persiapkan dirimu untuk mendapatkan pekerjaan.
           </p>
         </div>
-
+                <!-- ADSTERRA NATIVE BANNER -->
+        <div
+          id="kerjivaJobseekerAd"
+          style="
+            width:100%;
+            margin:0 0 25px;
+            text-align:center;
+          "
+        >
+          <div id="container-6f4dbf7ae75c609a03b488eb9870447e"></div>
+        </div>
+    
         <!-- STATISTIK -->
         <div style="
           display:grid;
@@ -7210,6 +7221,17 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
 
 document.body.innerHTML = "";
 document.body.appendChild(dashboard);
+
+// LOAD ADSTERRA NATIVE BANNER
+const jobseekerAdScript = document.createElement("script");
+jobseekerAdScript.async = true;
+jobseekerAdScript.setAttribute("fetchpriority", "high");
+jobseekerAdScript.setAttribute("data-cfasync", "false");
+jobseekerAdScript.src =
+  "https://bauval.org/21/6f4dbf7ae75c609a03b488eb9870447e";
+
+dashboard.appendChild(jobseekerAdScript);
+
 translateJobseekerDashboard(dashboard);
 
 
