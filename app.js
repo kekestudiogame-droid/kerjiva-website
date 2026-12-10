@@ -9765,6 +9765,17 @@ window.showCompanyDashboard = async function () {
             Kelola lowongan dan kebutuhan rekrutmen perusahaan Anda.
           </p>
         </div>
+                <!-- ADSTERRA BANNER 300x250 -->
+        <div
+          id="kerjivaCompanyAd"
+          style="
+            width:100%;
+            margin:0 0 25px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+          "
+        ></div>
 
         <!-- STATISTIK -->
         <div style="
@@ -9976,9 +9987,29 @@ window.showCompanyDashboard = async function () {
 
  document.body.innerHTML = "";
  document.body.appendChild(dashboard);
-  
- translateCompanyDashboard();
-  
+
+// LOAD ADSTERRA BANNER 300x250
+const companyAdConfig = document.createElement("script");
+companyAdConfig.textContent = `
+  window.atOptions = {
+    'key' : '27e974698f2909207a6b4e80a56da73c',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+`;
+dashboard.appendChild(companyAdConfig);
+
+const companyAdScript = document.createElement("script");
+companyAdScript.async = true;
+companyAdScript.setAttribute("data-cfasync", "false");
+companyAdScript.src =
+  "https://bauval.org/22/27e974698f2909207a6b4e80a56da73c";
+
+dashboard.appendChild(companyAdScript);
+
+translateCompanyDashboard();
 
 const companyHeaderName = document.getElementById("companyHeaderName");
 const userDataHeader = localStorage.getItem("kerjivaUser");
