@@ -9989,6 +9989,9 @@ window.showCompanyDashboard = async function () {
  document.body.appendChild(dashboard);
 
 // LOAD ADSTERRA BANNER 300x250
+const companyAdContainer =
+  dashboard.querySelector("#kerjivaCompanyAd");
+
 const companyAdConfig = document.createElement("script");
 companyAdConfig.textContent = `
   window.atOptions = {
@@ -9999,7 +10002,8 @@ companyAdConfig.textContent = `
     'params' : {}
   };
 `;
-dashboard.appendChild(companyAdConfig);
+
+companyAdContainer.appendChild(companyAdConfig);
 
 const companyAdScript = document.createElement("script");
 companyAdScript.async = true;
@@ -10007,7 +10011,7 @@ companyAdScript.setAttribute("data-cfasync", "false");
 companyAdScript.src =
   "https://bauval.org/22/27e974698f2909207a6b4e80a56da73c";
 
-dashboard.appendChild(companyAdScript);
+companyAdContainer.appendChild(companyAdScript);
 
 translateCompanyDashboard();
 
