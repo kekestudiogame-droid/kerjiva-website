@@ -1,1 +1,375 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Daftar Lowongan Kerja Terbaru | Kerjiva</title>
+
+  <meta name="description" content="Temukan informasi lowongan kerja dari berbagai perusahaan melalui Kerjiva. Kunjungi Kerjiva untuk informasi dan layanan pencarian kerja.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kerjiva.com/jobs.html">
+  <link rel="icon" href="/kerjiva-favicon.png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #263445;
+    }
+
+    header {
+      background: #123b6d;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .main-link {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 22px;
+      border-radius: 6px;
+      background: white;
+      color: #123b6d;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      width: min(1100px, 92%);
+      margin: 30px auto;
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .filters input,
+    .filters select {
+      flex: 1;
+      min-width: 200px;
+      padding: 13px;
+      border: 1px solid #d5deea;
+      border-radius: 7px;
+      font-size: 15px;
+    }
+
+    .job-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+
+    .job-card {
+      background: white;
+      border: 1px solid #e1e7ef;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.04);
+    }
+
+    .job-card h2 {
+      margin: 0 0 12px;
+      color: #123b6d;
+      font-size: 19px;
+      line-height: 1.4;
+    }
+
+    .job-card p {
+      margin: 8px 0;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 10px;
+      border-radius: 5px;
+      background: #e7f5ec;
+      color: #237342;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .status.expired {
+      background: #fdeaea;
+      color: #b42318;
+    }
+
+    .job-link {
+      display: block;
+      margin-top: 18px;
+      padding: 11px;
+      text-align: center;
+      background: #123b6d;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    #message {
+      text-align: center;
+      padding: 30px 10px;
+      color: #64748b;
+    }
+
+    footer {
+      margin-top: 45px;
+      padding: 25px 15px;
+      background: #123b6d;
+      color: white;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    footer a {
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Informasi Lowongan Kerja</h1>
+  <p>Temukan berbagai informasi lowongan kerja melalui Kerjiva.</p>
+  <a class="main-link" href="https://kerjiva.com/">
+    Kunjungi Website Kerjiva
+  </a>
+</header>
+
+<main>
+
+  <div class="filters">
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Cari posisi atau lokasi pekerjaan..."
+    >
+
+    <select id="categoryFilter">
+      <option value="">Semua Kategori</option>
+    </select>
+  </div>
+
+  <div id="message">Memuat informasi lowongan kerja...</div>
+  <section class="job-list" id="jobList"></section>
+
+</main>
+
+<footer>
+  <p>Informasi lowongan kerja dari Kerjiva.</p>
+  <a href="https://kerjiva.com/">Kunjungi Kerjiva.com</a>
+</footer>
+
+<script>
+const SUPABASE_URL =
+  "https://ksqrimmecpriyepsuclc.supabase.co";
+
+const SUPABASE_KEY =
+  "sb_publishable_xvPQL9oniSRwZoqmSc5W4A_NS9ldWIL";
+
+const jobList = document.getElementById("jobList");
+const message = document.getElementById("message");
+const searchInput = document.getElementById("searchInput");
+const categoryFilter = document.getElementById("categoryFilter");
+
+let allJobs = [];
+
+async function loadJobs() {
+  try {
+    const response = await fetch(
+      `${SUPABASE_URL}/rest/v1/jobs?status=eq.published&select=*&order=published_at.desc.nullslast,created_at.desc`,
+      {
+        headers: {
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`
+        }
+      }
+    );
+
+    if (!response.ok) {
+      throw new Error("Gagal mengambil data lowongan.");
+    }
+
+    allJobs = await response.json();
+
+    renderCategories();
+    renderJobs();
+
+  } catch (error) {
+    console.error("Kerjiva Jobs:", error);
+    message.textContent =
+      "Informasi lowongan belum dapat dimuat. Silakan kunjungi Kerjiva.com.";
+  }
+}
+
+function isExpired(deadline) {
+  if (!deadline) return false;
+
+  const dateText = String(deadline).trim();
+
+  const deadlineDate = /^\d{4}-\d{2}-\d{2}$/.test(dateText)
+    ? new Date(`${dateText}T23:59:59`)
+    : new Date(dateText);
+
+  if (Number.isNaN(deadlineDate.getTime())) return false;
+
+  return deadlineDate < new Date();
+}
+
+function formatDate(dateValue) {
+  if (!dateValue) return "-";
+
+  const date = new Date(dateValue);
+
+  if (Number.isNaN(date.getTime())) return "-";
+
+  return date.toLocaleDateString("id-ID", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+}
+
+function renderCategories() {
+  const categories = [
+    ...new Set(
+      allJobs
+        .map(job => job.category)
+        .filter(Boolean)
+    )
+  ];
+
+  categoryFilter.innerHTML =
+    '<option value="">Semua Kategori</option>';
+
+  categories.forEach(category => {
+    const option = document.createElement("option");
+    option.value = category;
+    option.textContent = category;
+    categoryFilter.appendChild(option);
+  });
+}
+
+function renderJobs() {
+  const keyword = searchInput.value.toLowerCase().trim();
+  const selectedCategory = categoryFilter.value;
+
+  const filteredJobs = allJobs.filter(job => {
+    const searchableText = [
+      job.title,
+      job.company,
+      job.company_name,
+      job.location,
+      job.category
+    ].filter(Boolean).join(" ").toLowerCase();
+
+    const matchesKeyword = searchableText.includes(keyword);
+    const matchesCategory =
+      !selectedCategory || job.category === selectedCategory;
+
+    return matchesKeyword && matchesCategory;
+  });
+
+  jobList.innerHTML = "";
+
+  if (!filteredJobs.length) {
+    message.textContent = "Belum ada lowongan yang sesuai.";
+    message.style.display = "block";
+    return;
+  }
+
+  message.style.display = "none";
+
+  filteredJobs.forEach(job => {
+    const expired = isExpired(job.application_deadline);
+
+    const title = job.title || "Lowongan Kerja";
+    const company =
+      job.company_name || job.company || "Perusahaan";
+    const location = job.location || "Lokasi tidak dicantumkan";
+    const category = job.category || "Umum";
+
+    const card = document.createElement("article");
+    card.className = "job-card";
+
+    const heading = document.createElement("h2");
+    heading.textContent = title;
+
+    const companyText = document.createElement("p");
+    companyText.textContent = `Perusahaan: ${company}`;
+
+    const locationText = document.createElement("p");
+    locationText.textContent = `Lokasi: ${location}`;
+
+    const categoryText = document.createElement("p");
+    categoryText.textContent = `Kategori: ${category}`;
+
+    const postedText = document.createElement("p");
+    postedText.textContent =
+      `Tanggal posting: ${formatDate(job.created_at)}`;
+
+    const status = document.createElement("span");
+    status.className = expired
+      ? "status expired"
+      : "status";
+
+    status.textContent = expired
+      ? "Kedaluwarsa"
+      : "Dipublikasikan";
+
+    const link = document.createElement("a");
+    link.className = "job-link";
+    link.href = "https://kerjiva.com/";
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "Kunjungi Kerjiva";
+
+    card.append(
+      heading,
+      companyText,
+      locationText,
+      categoryText,
+      postedText,
+      status,
+      link
+    );
+
+    jobList.appendChild(card);
+  });
+}
+
+searchInput.addEventListener("input", renderJobs);
+categoryFilter.addEventListener("change", renderJobs);
+
+loadJobs();
+</script>
+
+</body>
+</html>
+
