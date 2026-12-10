@@ -12022,9 +12022,10 @@ async function publishMyJob(jobId, skipConfirmation = false) {
     );
 
     let updateData = {
-      status: "published",
-      company_name: companyName
-    };
+    status: "published",
+    company_name: companyName,
+    published_at: new Date().toISOString()
+   };
 
     // Terjemahkan jika ada kolom Inggris yang kosong
     if (needsTranslation) {
