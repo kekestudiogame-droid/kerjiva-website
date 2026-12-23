@@ -10885,6 +10885,17 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
           margin:auto;
           padding:35px 25px;
         ">
+        <!-- ADSTERRA BANNER 728x90 - PROFIL PERUSAHAAN -->
+     <div
+     id="kerjivaCompanyProfileAd"
+     style="
+     width:100%;
+     max-width:728px;
+     margin:0 auto 24px;
+     overflow-x:auto;
+     text-align:center;
+    "
+     ></div>
 
           <div style="
             background:white;
@@ -11077,10 +11088,71 @@ const accessToken = localStorage.getItem("kerjivaAccessToken");
       </div>
     `;
 
-  document.body.innerHTML = "";
-  document.body.appendChild(profile);
-  translateCompanyProfile(profile);
+ document.body.innerHTML = "";
+document.body.appendChild(profile);
 
+// ================= ADSTERRA BANNER 728x90 =================
+
+const companyProfileAd = document.getElementById(
+  "kerjivaCompanyProfileAd"
+);
+
+if (companyProfileAd) {
+  const adFrame = document.createElement("iframe");
+
+  adFrame.title = "Kerjiva Company Profile Advertisement";
+  adFrame.width = "728";
+  adFrame.height = "90";
+
+  adFrame.style.cssText = `
+    display:block;
+    width:728px;
+    height:90px;
+    border:0;
+    margin:0 auto;
+  `;
+
+  adFrame.setAttribute("loading", "lazy");
+
+  adFrame.srcdoc = `
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <style>
+        html, body {
+          margin: 0;
+          padding: 0;
+          width: 728px;
+          height: 90px;
+          overflow: hidden;
+        }
+      </style>
+    </head>
+    <body>
+      <script>
+        var atOptions = {
+          'key' : '5b51bced34fbcd6613c1eef987582699',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      <\/script>
+
+      <script
+        data-cfasync="false"
+        src="https://bauval.org/22/5b51bced34fbcd6613c1eef987582699">
+      <\/script>
+    </body>
+    </html>
+  `;
+
+  companyProfileAd.appendChild(adFrame);
+}
+
+translateCompanyProfile(profile);
+    
 if (window.setLanguage) {
   window.setLanguage(localStorage.getItem("siteLanguage") || "id");
 
