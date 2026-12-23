@@ -286,6 +286,7 @@ function renderJobs() {
       job.company,
       job.company_name,
       job.location,
+      job.city,
       job.category
     ].filter(Boolean).join(" ").toLowerCase();
 
@@ -312,7 +313,7 @@ function renderJobs() {
     const title = job.title || "Lowongan Kerja";
     const company =
       job.company_name || job.company || "Perusahaan";
-    const location = job.location || "Lokasi tidak dicantumkan";
+   const location = job.city || job.location || "Lokasi tidak dicantumkan";
     const category = job.category || "Umum";
 
     const card = document.createElement("article");
